@@ -13,10 +13,10 @@
     "rent": 1200,
     "city": "New York",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/1a/6d/52/1a6d52c0341a9f8597bf5b9a2ac3df7f.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/37/1c/1b/371c1bf6ea3f0ccfc74be5dcea90c0c8.jpg",
-      "garage": "https://i.pinimg.com/736x/8d/ff/13/8dff13e28a0f7cc299d4f282b8cae0d1.jpg",
-      "pool": "https://i.pinimg.com/1200x/f0/8e/3c/f08e3c5b5c52f77af826bb5d96f2758e.jpg"
+      "bedroom": "https://www.luxurychicagoapartments.com/wp-content/uploads/2023/03/Seven-10-West-2-Bedroom-06.jpg",
+      "bathroom": "https://www.sdflats.com/wp-content/uploads/2022/08/small-apartment-bathroom.jpg",
+      "garage": "https://providenceofnorthlake.com/assets/images/cache/single-13-94f2f8f6b633796f61e339b3d7082ebd.jpg",
+      "pool": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/167439802.jpg?k=ab655400492fb279aa2b53959b27ad28951e10786018f1459c801aca431ac443&o="
     }
   },
   {
@@ -33,10 +33,10 @@
     "rent": 4500,
     "city": "Los Angeles",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/df/46/31/df4631f8f517c12e4f9beefaf24d5f84.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/93/3f/09/933f09501d1ce0fbf8e19a0fb70d1377.jpg",
-      "garage": "https://i.pinimg.com/736x/03/4b/9f/034b9fcdcb2d9dc233a7cdc26c89eac3.jpg",
-      "pool": "https://i.pinimg.com/1200x/74/72/44/747244ad2cd0f01f680ac2f9ce0eecfc.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2022/09/Miami-decor-style-in-a-glam-bedroom-by-Decorilla-designer-Renata-P-1024x683.jpg",
+      "bathroom": "https://magiagranite.com/uploads/6a1daa78-3ec8-4408-94d6-dd6d1de13b07.jpg",
+      "garage": "https://www.stottobuild.co.uk/wp-content/uploads/2023/02/WhatsApp-Image-2023-02-09-at-16.46.19.jpeg",
+      "pool": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/568380852.jpg?k=e9eb973ff8119b4f96f0056f12f8b80860a0167ccdf691cb158e9b5b21312bb7&o="
     }
   },
   {
@@ -53,10 +53,10 @@
     "rent": 2200,
     "city": "Chicago",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/41/1b/fd/411bfd966dcf4945b6cc42a7a2df31f2.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/6e/61/3c/6e613c73e4fb41a6c0de2e5f5b2dbf98.jpg",
-      "garage": "https://i.pinimg.com/736x/09/b2/09/09b2093172e9dbdfa5f4d693bb1098a8.jpg",
-      "pool": "https://i.pinimg.com/1200x/9e/37/ce/9e37ce888f3a85e844eb7786fb87cf0b.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2022/09/Modern-country-decor-in-farmhouse-interiors-bedroom-by-Sharene-M.jpg",
+      "bathroom": "https://www.freestandingbath.co.uk/wp-content/uploads/2025/02/luxury-bathroom-featured.jpg",
+      "garage": "https://alansfactoryoutlet.com/wp-content/uploads/2022/05/30x30-Vertical-Metal-Garage-2.jpg",
+      "pool": "https://www.visitmysmokies.com/media/6854ef3b4eb6b2e2ff9ed638/large.webp"
     }
   },
   {
@@ -73,15 +73,15 @@
     "rent": 1800,
     "city": "Houston",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/b1/6f/89/b16f89c278a1ad72e36c1a730db3f756.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/cc/78/fc/cc78fc5462e32e82b55a9d1f71df4cf0.jpg",
-      "garage": "https://i.pinimg.com/736x/eb/d0/aa/ebd0aa2fcb281d2785d518e808a0d2df.jpg",
-      "pool": "https://i.pinimg.com/1200x/ea/6f/e4/ea6fe40682f37d04b719529f3a7df321.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2025/02/A-serene-sophisticated-take-on-Miami-decor-style-by-Decorilla-1024x768.jpeg",
+      "bathroom": "https://metrobathandtile.com/wp-content/uploads/luxury-bathroom-remodel.jpg",
+      "garage": "https://www.eversafebuildings.com/wp-content/uploads/2020/08/2-car-3-1024x762.jpg",
+      "pool": "https://www.slow-provence.com/uploads/thumbnails/image/house-in-bedoin-with-private-pool-jacuzzi_jpg_2000x0.webp"
     }
   },
   {
     "id": 5,
-    "image": "https://archipro.com.au/images/s1/article/building/Form-Apartments-Port-Coogee-by-Stiebel-Eltron-.jpg",
+    "image": "https://d34mfkth6cubud.cloudfront.net/wp-content/uploads/2022/12/26065935/living-in-apartments-Cover-20221226.jpg",
     "type": "Apartment",
     "description": "Modern apartment with city view.",
     "street": "654 Pine St",
@@ -93,10 +93,10 @@
     "rent": 1400,
     "city": "San Francisco",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/3f/9a/6f/3f9a6f2c27b23c15b4ea52c6f5b15522.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/72/d7/4c/72d74cfcbfc365b75d27b86455b6fb11.jpg",
-      "garage": "https://i.pinimg.com/736x/02/7e/13/027e13a848a92d9da5fb2d9c0edde79a.jpg",
-      "pool": "https://i.pinimg.com/1200x/34/65/40/346540f03c3e603aea6935c16a4b40c4.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2022/09/Miami-decorating-style-in-a-bedroom-by-Decorilla-designer-Michelle-B-1024x683.jpg",
+      "bathroom": "https://s3.ap-south-1.amazonaws.com/images.woodenstreet.de/image/data/blog-images/09-oct-2024/4.jpg",
+      "garage": "https://www.americanmetalbuildings.com/wp-content/uploads/2023/09/30x30-two-car-garage-building.webp",
+      "pool": "https://www.rent.com/blog/wp-content/uploads/2023/02/NVL-broadstone-hero.jpg"
     }
   },
   {
@@ -113,10 +113,10 @@
     "rent": 5000,
     "city": "Miami",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/47/5d/17/475d1764b6f2e258b9bebe8f8df14d1b.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/0f/82/33/0f8233f73bc5e6e0e2c932a0b501f72e.jpg",
-      "garage": "https://i.pinimg.com/736x/41/a4/bc/41a4bccd9bfb087b904a024f5e2f8413.jpg",
-      "pool": "https://i.pinimg.com/1200x/a1/44/1d/a1441d6b6b7c78ac05687cd697f0eb9a.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2024/11/Glamorous-moody-mid-century-modern-bedroom-inspiration-by-DECORILLA-1-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/236x/44/db/10/44db103c4906f525ce4d2cd4634b28ea.jpg",
+      "garage": "https://yourbuildingteam.com/wp-content/uploads/2024/05/Ontario-Steel-Garage-Kits-in-Black-Metal.png",
+      "pool": "https://www.wop.no/wp-content/uploads/2025/06/wop-aguilas-levansur-home-vi-villaer-basseng-privat-villa-1600x1266.jpg?v=1749025586"
     }
   },
   {
@@ -133,10 +133,10 @@
     "rent": 1600,
     "city": "Phoenix",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/5a/13/0b/5a130bcb6e0a9fa9ea315b0d11e65db2.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/07/63/49/0763494cc857b2b9a71a8e7b6b053251.jpg",
-      "garage": "https://i.pinimg.com/736x/04/af/63/04af63bc9463f40ed2cc4e610d08f937.jpg",
-      "pool": "https://i.pinimg.com/1200x/8a/e6/5e/8ae65ef0ece7fe5abd94e3cea8cf0246.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2025/02/Elegant-kids-bedroom-by-one-of-Decorillas-top-New-York-interior-designers-Molly-I-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/236x/55/fd/4d/55fd4d81a6b2ac040530f85118760eef.jpg",
+      "garage": "https://coachhousegarages.com/wp-content/uploads/2024/08/garage-to-add-resale-value-to-home.jpg",
+      "pool": "https://i.etsystatic.com/37732197/r/il/e435e3/4693725857/il_fullxfull.4693725857_e0kh.jpg"
     }
   },
   {
@@ -153,10 +153,10 @@
     "rent": 1000,
     "city": "Seattle",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/67/6b/1a/676b1a45e324bbd1c76087c701ced362.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/14/0a/72/140a729283d362dfd244a7c791dcf8e5.jpg",
-      "garage": "https://i.pinimg.com/736x/e1/39/02/e13902c92df14e3e39fb8bcbac2b33cd.jpg",
-      "pool": "https://i.pinimg.com/1200x/d5/58/ea/d558eaec50fb8d0b0f3a695a7f28ab30.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2019/07/Eclectic-bedroom-interior-design-by-Decorilla-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/originals/61/6f/3e/616f3efd120c44e12a644464e5cafa3b.jpg",
+      "garage": "https://www.berkshiregardenbuildings.co.uk/wp-content/uploads/2017/03/LidgetCompton-Apex-Concrete-Garage-by-LidgetCompton.jpg",
+      "pool": "https://www.rent.com/blog/wp-content/uploads/2023/02/NVL-broadstone.jpg"
     }
   },
   {
@@ -173,10 +173,10 @@
     "rent": 2000,
     "city": "Denver",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/32/39/e2/3239e2c71ef0f8745a07b18a4a2734ba.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/d8/f8/96/d8f896f3b04a20f54dea5fe7b6b607c8.jpg",
-      "garage": "https://i.pinimg.com/736x/9f/aa/f0/9faaf024e4bbd178259e4d177ee7d64d.jpg",
-      "pool": "https://i.pinimg.com/1200x/ed/ce/64/edce648b3c623c31fdf17f8456d21bb6.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2024/03/Bold-and-colorful-primary-bedroom-by-Decorilla-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/474x/8f/7d/24/8f7d24620345924de21c6a2aba43e83c.jpg",
+      "garage": "https://www.berkshiregardenbuildings.co.uk/wp-content/uploads/2017/03/LidgetCompton-Pent-Concrete-Garage-PVCu-Brick-Posts.jpg",
+      "pool": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ87Hqi4MGzDqlXngyrV7pdl2wfdSaXbQxPHA&s"
     }
   },
   {
@@ -193,12 +193,13 @@
     "rent": 4800,
     "city": "San Diego",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/d6/27/e0/d627e00cc63b1be1a005cd3265561f42.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/34/69/9e/34699e9aa8e1d4adbb40eea17b8d1932.jpg",
-      "garage": "https://i.pinimg.com/736x/91/86/cc/9186ccdb9c10f2b2fc90d1b6d9830e3c.jpg",
-      "pool": "https://i.pinimg.com/1200x/49/5f/87/495f87d7931b745bbfd5c7a4e298e246.jpg"
+      "bedroom": "https://www.tlcinteriors.com.au/wp-content/uploads/2019/07/bedroom-with-black-panel-wallpaper-black-feature-wall-bohemian-style.jpg",
+      "bathroom": "https://i.pinimg.com/736x/7f/5d/7e/7f5d7e5452dec9bffaded976024627df.jpg",
+      "garage": "https://www.garagepride.co.uk/media/wysiwyg/Web_Images-26.jpg",
+      "pool": "https://s3.amazonaws.com/clients.casasmanuel.listingphotos/medium_48004_fabulous_3_bed_3_bath_villa_with_private_pool_070323161752_img_7770.jpg"
     }
   },
+
   {
     "id": 11,
     "image": "https://www.maramani.com/cdn/shop/articles/ID_24402-1.jpg?v=1700459989&width=1500",
@@ -213,12 +214,13 @@
     "rent": 1700,
     "city": "Austin",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/20/b4/ce/20b4ced54ec3ec2f2b58b31c5ab2af4c.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/af/e2/f9/afe2f9bc20b23f42f5c59ce8ce7f55ab.jpg",
-      "garage": "https://i.pinimg.com/736x/95/9e/0d/959e0d4456a9fbd406529f0cc3997412.jpg",
-      "pool": "https://i.pinimg.com/1200x/28/3c/09/283c09926a50f7ef6c5e0ee173a3e7f5.jpg"
+      "bedroom": "https://coralhomes.com.au/wp-content/uploads/2020/06/Bedroom-style5.jpg",
+      "bathroom": "https://www.beaumont-tiles.com.au/media/wysiwyg/Modern_Bathroom_Ideas_We_Know_Will_Inspire_You_To_Create_LARGE.jpg",
+      "garage": "https://images.squarespace-cdn.com/content/v1/635787fac2b4f82048ba3e5c/7d51c175-2467-4a74-ae17-5d23fcdf963d/stockman-double-garage.jpg",
+      "pool": "https://www.haydenoutdoors.com/wp-content/uploads/2024/08/IMG_0606-1200x900.jpg"
     }
   },
+
   {
     "id": 12,
     "image": "https://www.zillowstatic.com/bedrock/app/uploads/sites/47/2025/09/how-to-rent-an-apartment.jpg",
@@ -233,12 +235,13 @@
     "rent": 1300,
     "city": "Boston",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/4e/71/76/4e717608f71cf9d6a7d8e983b2981512.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/10/5c/59/105c59997e361fe74e5f4d29adb63d1e.jpg",
-      "garage": "https://i.pinimg.com/736x/12/e0/cd/12e0cd582f5bf4ab6eda8f6ea168ad0b.jpg",
-      "pool": "https://i.pinimg.com/1200x/9d/25/c8/9d25c869c2ca6625f728020f1272e699.jpg"
+      "bedroom": "https://stylesourcebook.com.au/_ipx/w_1500,f_webp,q_80/https://stylesourcebook-images.s3-ap-southeast-2.amazonaws.com/media/Hauus_Main-1670302582.jpg",
+      "bathroom": "https://magiagranite.com/uploads/6a1daa78-3ec8-4408-94d6-dd6d1de13b07.jpg",
+      "garage": "https://m.media-amazon.com/images/I/81F5khC+9rL._AC_UF894,1000_QL80_.jpg",
+      "pool": "https://ar.rdcpix.com/8ad550103da769283a84266e8ad4be68c-f3100747721od-w480_h480_q80.jpg"
     }
   },
+
   {
     "id": 13,
     "image": "https://assets.site-static.com/userFiles/2959/image/Blog/Professional_Advice/Row_House_vs_Townhouse.jpg",
@@ -253,12 +256,13 @@
     "rent": 2400,
     "city": "Philadelphia",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/12/ab/34/12ab34cd56ef78gh90ij12kl34mn56op.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/34/cd/56/34cd56ef78gh90ij12kl34mn56op78qr.jpg",
-      "garage": "https://i.pinimg.com/736x/56/ef/78/56ef78gh90ij12kl34mn56op78qr90st.jpg",
-      "pool": "https://i.pinimg.com/1200x/78/gh/90/78gh90ij12kl34mn56op78qr90st12uv.jpg"
+      "bedroom": "https://stylebyemilyhenderson.com/wp-content/uploads/2022/10/Emily-Henderson_How-to-Make-a-Bed_Opener_Updated-2022.jpg",
+      "bathroom": "https://www.realsimple.com/thmb/THIXCHo_Jn9ZD133OpsKuloAKJ8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/PoolBathVanity1-f5374a2caad04fb6b8a9d9afecce0e3f.jpg",
+      "garage": "https://www.thespruce.com/thmb/nAtVGOLdbfJ4_guzNBiR0eYz_Bg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Snapinsta.app_347623028_548055114167021_6996006396423841680_n_1080-f1cfd901896e4e2fa7c0a45ab6f542e6.jpg",
+      "pool": "https://galaxyhomerecreation.com/wp-content/uploads/2022/12/galaxy-inground-pool-banner-2.jpg"
     }
   },
+
   {
     "id": 14,
     "image": "https://a0.muscache.com/im/pictures/miso/Hosting-18783099/original/c68969bf-4c68-4685-9502-583553b18ee7.jpeg?im_w=720",
@@ -273,12 +277,13 @@
     "rent": 5200,
     "city": "Los Angeles",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/aa/11/bb/aa11bb22cc33dd44ee55ff66gg77hh88.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/bb/22/cc/bb22cc33dd44ee55ff66gg77hh88ii99.jpg",
-      "garage": "https://i.pinimg.com/736x/cc/33/dd/cc33dd44ee55ff66gg77hh88ii99jj00.jpg",
-      "pool": "https://i.pinimg.com/1200x/dd/44/ee/dd44ee55ff66gg77hh88ii99jj00kk11.jpg"
+      "bedroom": "https://static1.squarespace.com/static/52efdac1e4b07964224912f6/t/58ac786f197aeab50dee7fd3/1487698037464/Old+Brand+New+%E2%80%A2+3+Ways+to+Style+Your+Pillows+on+a+King+Size+Bed?format=750w",
+      "bathroom": "https://cuisinesrochon.com/wp-content/uploads/2024/09/6.-Couleurs-claires-petite-salle-de-bain-2.jpg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiwRqMAC0IpgpzrixvmARXFZSHwfTtNU0gpA&s",
+      "pool": "https://media.vrbo.com/lodging/111000000/110560000/110552700/110552626/7be39841.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
     }
   },
+
   {
     "id": 15,
     "image": "https://www.bhg.com/thmb/FcKK-L23QiqiDVjrjLgfa1uFZU8=/4000x0/filters:no_upscale():strip_icc()/101495134_preview-b192d3b7d4b04188a014754b9ffa6f79.jpg",
@@ -293,12 +298,13 @@
     "rent": 1650,
     "city": "Dallas",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/11/22/33/11223344556677889900aabbccddeeff.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/44/55/66/44556677889900aabbccddeeff112233.jpg",
-      "garage": "https://i.pinimg.com/736x/77/88/99/77889900aabbccddeeff112233445566.jpg",
-      "pool": "https://i.pinimg.com/1200x/22/33/44/223344556677889900aabbccddeeff11.jpg"
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2024/11/A-cozy-modern-vintage-bedroom-design-with-layered-textures-and-accent-lighting-by-Decorilla-1024x1024.jpeg",
+      "bathroom": "https://cdn.mos.cms.futurecdn.net/eTNXfWeRPLZoExkygDaRDL.jpg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyxIlGLoalVeJTxn3ElDfypH4iXtuZxSawnw&s",
+      "pool": "https://img2.storyblok.com/f/76838/800x600/e30e34db1f/xwhnjeoroom96yyhy3oq.jpg"
     }
   },
+
   {
     "id": 16,
     "image": "https://jbartlett.org/wp-content/uploads/shutterstock_156818384-1030x684.jpg",
@@ -307,18 +313,19 @@
     "street": "101 Elm St",
     "beds": 1,
     "baths": 1,
-    "garage": 0,
+    "garage": 1,
     "swimmingPool": 1,
     "owner": "Chloe Lee",
     "rent": 1100,
     "city": "San Jose",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/aa/bb/11/aabb11cc22dd33ee44ff55gg66hh77ii.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/bb/cc/22/bbcc22dd33ee44ff55gg66hh77ii88.jpg",
-      "garage": "",
-      "pool": "https://i.pinimg.com/1200x/cc/dd/33/ccdd33ee44ff55gg66hh77ii88jj99.jpg"
+      "bedroom": "https://www.povison.com/blog/wp-content/uploads/2025/09/mid-century-modern-bedroom-design-playful-pops-of-color-1024x683.webp",
+      "bathroom": "https://wellcraftkitchens.com/wp-content/uploads/2025/04/b67e299b5056aed7670acd30a9705df8.jpg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZK7PwjRLfHyCRDhKGnp2Sc8uvpY1X145Bqw&s",
+      "pool": "https://images1.apartments.com/i2/Ld2PdusWipoW3XoKzuuMcqYSh120nDDBNkHEtc2LKkY/117/maa-katy-trail-dallas-tx-building-photo.jpg?p=1"
     }
   },
+
   {
     "id": 17,
     "image": "https://assets.site-static.com/userFiles/2959/image/Blog/Professional_Advice/Benefits_of_Townhomes.jpg",
@@ -333,12 +340,13 @@
     "rent": 2500,
     "city": "Orlando",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/11/22/aa/1122aa33bb44cc55dd66ee77ff88gg99.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/22/33/bb/2233bb44cc55dd66ee77ff88gg99hh00.jpg",
-      "garage": "https://i.pinimg.com/736x/33/44/cc/3344cc55dd66ee77ff88gg99hh00ii11.jpg",
-      "pool": "https://i.pinimg.com/1200x/44/55/dd/4455dd66ee77ff88gg99hh00ii11jj22.jpg"
+      "bedroom": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR934R0BFojHSdo0waffKuBG9WhnAkyMBTwUQ&s",
+      "bathroom": "https://europeangranitedesign.com/wp-content/uploads/2025/03/grey-modern-small-bathroom-designs-19.jpg.webp",
+      "garage": "https://palmako.co.uk/cdn/shop/files/1_Palmako_garage_Roger_28.4_m2_with_wooden_gate_NATURAL_wb.jpg?v=1753948674&width=460",
+      "pool": "https://leisurepoolsusa.com/wp-content/uploads/2022/05/best-type-of-swimming-pool-for-my-home.webp"
     }
   },
+
   {
     "id": 18,
     "image": "https://res.cloudinary.com/dw4e01qx8/f_auto,q_auto/images/ow9ro9invlimrgexsozo",
@@ -348,17 +356,18 @@
     "beds": 5,
     "baths": 4,
     "garage": 2,
-    "swimmingPool": 0,
+    "swimmingPool": 1,
     "owner": "Ava Scott",
     "rent": 4700,
     "city": "Miami",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/aa/22/bb/aa22bb33cc44dd55ee66ff77gg88hh99.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/bb/33/cc/bb33cc44dd55ee66ff77gg88hh99ii00.jpg",
-      "garage": "https://i.pinimg.com/736x/cc/44/dd/cc44dd55ee66ff77gg88hh99ii00jj11.jpg",
-      "pool": ""
+      "bedroom": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXBQ4rCva4kC9CGD3O5COYcoLajHL1udE67SbdCn9jM8RibR8A64NBX92J1HG6yu2XM-Yw0x6Mfq3OTTta6J_F2EULsmaT8GCgOUq7AEW3ej3Df9tzgpmD6Fjj9Gsoau2p7PENmi8s5Hml/s2048/DSC09337.jpg",
+      "bathroom": "https://bendmagazine.com/wp-content/uploads/2022/04/light-turquoise-spa-like-bathroom-Analicia-Herrmann.jpg",
+      "garage": "https://summerhouse24.co.uk/wp-content/uploads/2021/10/Wooden-Garage-with-Storage-Room-Model-Q-70mm-6-x-65m.jpg",
+      "pool": "https://media.vrbo.com/lodging/91000000/90920000/90910800/90910790/72de242e.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
     }
   },
+
   {
     "id": 19,
     "image": "https://i.pinimg.com/736x/79/48/b4/7948b4a25d9a7110c202329eb10cc210.jpg",
@@ -368,17 +377,18 @@
     "beds": 3,
     "baths": 2,
     "garage": 1,
-    "swimmingPool": 0,
+    "swimmingPool": 1,
     "owner": "Ethan Walker",
     "rent": 1750,
     "city": "Atlanta",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/11/aa/22/11aa22bb33cc44dd55ee66ff77gg88hh99.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/22/bb/33/22bb33cc44dd55ee66ff77gg88hh99ii00.jpg",
-      "garage": "https://i.pinimg.com/736x/33/cc/44/33cc44dd55ee66ff77gg88hh99ii00jj11.jpg",
-      "pool": ""
+      "bedroom": "https://buildingandinteriors.com/wp-content/uploads/2023/11/cropped-teal-blue-modern-bedroom-arched-ceiling-AFtVEuUBaRx96AePnyXKyD-e517c5c563294a129a5f56fd3510b485.jpg",
+      "bathroom": "https://emaxgds5nw8.exactdn.com/app/uploads/2024/10/Bacon-Brighton-Modern-Bathroom-Blue-Tiles-Natural-Stone-Free-Standing-Bath-0005.jpg?strip=all&lossy=1&ssl=1",
+      "garage": "https://coachhousegarages.com/wp-content/uploads/2024/08/garage-to-add-resale-value-to-home.jpg",
+      "pool": "https://i.etsystatic.com/37732197/r/il/6a194c/6660086764/il_fullxfull.6660086764_ejzy.jpg"
     }
   },
+
   {
     "id": 20,
     "image": "https://karnakrealestatedevelopments.com/wp-content/uploads/2024/11/%D8%B4%D9%82%D8%A9.jpg",
@@ -387,18 +397,19 @@
     "street": "505 Pine St",
     "beds": 2,
     "baths": 1,
-    "garage": 0,
+    "garage": 2,
     "swimmingPool": 1,
     "owner": "Isabella Young",
     "rent": 1250,
     "city": "Austin",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/aa/11/cc/aa11cc22dd33ee44ff55gg66hh77ii88.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/bb/22/dd/bb22dd33ee44ff55gg66hh77ii88jj99.jpg",
-      "garage": "",
-      "pool": "https://i.pinimg.com/1200x/cc/33/ee/cc33ee44ff55gg66hh77ii88jj99kk00.jpg"
+      "bedroom": "https://i.pinimg.com/originals/50/b3/59/50b35925e6f143ea839e218d3275dd9e.jpg",
+      "bathroom": "https://www.bellabathrooms.co.uk/blog/wp-content/uploads/2015/06/iStock-601118806-1.jpg",
+      "garage": "https://www.garageliving.com/hubfs/Imported_Blog_Media/organized-garage-interior-gl070815.jpg",
+      "pool": "https://www.azurliving.com/assets/files/costa-del-sol/estepona-ch1/campanario_05.jpg"
     }
   },
+
   {
     "id": 21,
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjU0N3tOA3RmzQP3cJXHxfMnf4-61I1D7lT8C_6umhV7nuRu4lJSmP1ebU1ulGMtkxMKY&usqp=CAU",
@@ -413,12 +424,13 @@
     "rent": 2300,
     "city": "Charlotte",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/aa/22/11/aa22112233bb44cc55dd66ee77ff88.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/bb/33/22/bb33224455cc66dd77ee88ff99gg00.jpg",
-      "garage": "https://i.pinimg.com/736x/cc/44/33/cc44335566dd77ee88ff99gg00hh11.jpg",
-      "pool": "https://i.pinimg.com/1200x/dd/55/44/dd55446677ee88ff99gg00hh11ii22.jpg"
+      "bedroom": "https://i.pinimg.com/564x/21/2d/96/212d96b6093fd9cce434df794700cfb6.jpg",
+      "bathroom": "https://thelondonbathco.co.uk/wp-content/uploads/2021/07/iStock-1285717693-1920x1280.jpg",
+      "garage": "https://assets.architecturaldesigns.com/cdn-cgi/image/width=3840,quality=75,format=auto,slow-connection-quality=50/plan_assets/62636/original/62636DJ_photo_001_1696529383.jpg",
+      "pool": "https://plungepools.com/wp-content/uploads/2023/11/pool-care-101-1024x536.jpg"
     }
   },
+
   {
     "id": 22,
     "image": "https://elegantmexico-staging.s3.us-east-2.amazonaws.com/2021/08/Image-095_v2-scaled.jpg",
@@ -433,12 +445,13 @@
     "rent": 5500,
     "city": "Los Angeles",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/11/22/aa/1122aa33bb44cc55dd66ee77ff88.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/22/33/bb/2233bb44cc55dd66ee77ff88gg99.jpg",
-      "garage": "https://i.pinimg.com/736x/33/44/cc/3344cc55dd66ee77ff88gg99hh00.jpg",
-      "pool": "https://i.pinimg.com/1200x/44/55/dd/4455dd66ee77ff88gg99hh00ii11.jpg"
+      "bedroom": "https://i.pinimg.com/736x/62/ed/7b/62ed7b6a22e490b0ff6271aa3f85699e.jpg",
+      "bathroom": "https://images.victorianplumbing.co.uk/products/harmonia-modern-bathroom-suite/mainimages/hbs01th_l.jpg?origin=hbs01th_l.jpg&w=675",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCaDWdBirgHv1iky5RijFE9E5uWGnhBaMeOdtbPSWDUa2ZlOCKgqp5YpMpXAHOVPBHM9w&usqp=CAU",
+      "pool": "https://q-xx.bstatic.com/xdata/images/hotel/max500/425096406.jpg?k=af63d25b7b6ad08c8fc1e3f67f9d2b63300612cdf5507cae4fcd094a67e8c413&o="
     }
   },
+
   {
     "id": 23,
     "image": "https://medias.renoassistance.ca/image/upload/ar_4:3,c_crop/v1730239142/renoassistance/residential/articles/2023-12/styles-de-maison/Modern-house-with-pool.jpg",
@@ -448,17 +461,18 @@
     "beds": 3,
     "baths": 2,
     "garage": 1,
-    "swimmingPool": 0,
+    "swimmingPool": 1,
     "owner": "Liam Hill",
     "rent": 1600,
     "city": "Denver",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/aa/11/22/aa112233bb44cc55dd66ee77ff88.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/bb/22/33/bb223344cc55dd66ee77ff88gg99.jpg",
-      "garage": "https://i.pinimg.com/736x/cc/33/44/cc33445566dd77ee88ff99gg00.jpg",
-      "pool": ""
+      "bedroom": "https://st.hzcdn.com/simgs/7c8118ce0c646109_3-8634/home-design.jpg",
+      "bathroom": "https://www.epicsurface.com/storage/2024/09/en-5-things-to-change-to-make-your-bathroom-modern_66ed5497b7d1d.jpeg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWTCbZmXJ8CbK0WaX-d37K23vuUjbSymCx3w&s",
+      "pool": "https://i.etsystatic.com/37732197/r/il/df700e/4558512234/il_570xN.4558512234_3xwm.jpg"
     }
   },
+
   {
     "id": 24,
     "image": "https://images.airtasker.com/v7/https://airtasker-seo-assets-prod.s3.amazonaws.com/en_AU/1752455339405-multi-story-apartment.jpg",
@@ -467,18 +481,16 @@
     "street": "909 Chestnut Ave",
     "beds": 2,
     "baths": 1,
-    "garage": 0,
+    "garage": 2,
     "swimmingPool": 1,
     "owner": "Avery Green",
     "rent": 1350,
     "city": "Seattle",
     "featurePhotos": {
-      "bedroom": "https://i.pinimg.com/736x/aa/33/bb/aa33bb44cc55dd66ee77ff88gg99.jpg",
-      "bathroom": "https://i.pinimg.com/1200x/bb/44/cc/bb44cc55dd66ee77ff88gg99hh00.jpg",
-      "garage": "",
-      "pool": "https://i.pinimg.com/1200x/cc/55/dd/cc55dd66ee77ff88gg99hh00ii11.jpg"
+      "bedroom": "https://i.pinimg.com/736x/0a/d9/51/0ad951f4c92198b192f9afd5d8fee59f.jpg",
+      "bathroom": "https://getcanopy.co/cdn/shop/articles/pexels-christa-grover-977018-1910472_a6eacbcd-2d05-4163-aea7-af448d9d7a95.jpg?v=1732249806",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzWFFGjKYlwiZVciL-YJfb84b3oGAduhTiXQ&s",
+      "pool": "https://media-feed.resales-online.com/live/ShowFeedImage.asp?SecId=amra6tggnszrpmd&Id=P1&ImgId=X1016543&z=1741974336"
     }
   }
 ]
-
-
